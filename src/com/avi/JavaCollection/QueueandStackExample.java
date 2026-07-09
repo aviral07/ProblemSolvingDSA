@@ -1,3 +1,5 @@
+package com.avi.JavaCollection;
+
 import java.util.*;
 
 public class QueueandStackExample {
