@@ -38,6 +38,11 @@ public class findPathDFSAdjacencyList {
             graph.computeIfAbsent(u, k -> new ArrayList<>()).add(v);
             graph.computeIfAbsent(v, k -> new ArrayList<>()).add(u);
         }
+     /* below is same what we did above but in one line
+       if (!graph.containsKey(u)) {
+            graph.put(u, new ArrayList<>());
+        }
+        graph.get(u).add(v);return*/
 
         return dfsHelper(graph,source,destination, vis);
 
